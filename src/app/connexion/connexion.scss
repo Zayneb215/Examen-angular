@@ -1,0 +1,17 @@
+.connexion {
+  width: 350px;
+  margin: 80px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+input[matInput] {
+  padding: 16px !important;
+  font-size: 17px;
+}
